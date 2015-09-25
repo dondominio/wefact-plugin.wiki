@@ -1,5 +1,3 @@
-# WeFact Registrar Plugin
-
 Find more information about this plugin on the online documentation:
 
 * [WeFact Registrar Plugin documentation (English)](https://dev.mrdomain.com/wefact)
